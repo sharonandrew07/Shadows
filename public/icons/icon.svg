@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="36%" r="78%">
+      <stop offset="0" stop-color="#2d2468" />
+      <stop offset="0.55" stop-color="#120f2c" />
+      <stop offset="1" stop-color="#05060b" />
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#cdbbff" stop-opacity="0.5" />
+      <stop offset="1" stop-color="#cdbbff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lamp" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffcf7a" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#ffcf7a" stop-opacity="0" />
+    </radialGradient>
+    <mask id="crescent">
+      <rect width="512" height="512" fill="#fff" />
+      <circle cx="296" cy="176" r="72" fill="#000" />
+    </mask>
+  </defs>
+
+  <!-- night sky (full bleed so the artwork is safe as a maskable icon) -->
+  <rect width="512" height="512" fill="url(#sky)" />
+
+  <!-- crescent moon -->
+  <circle cx="256" cy="196" r="150" fill="url(#halo)" />
+  <circle cx="256" cy="196" r="86" fill="#efe9ff" mask="url(#crescent)" />
+
+  <!-- Ashgrove Manor silhouette -->
+  <circle cx="256" cy="372" r="96" fill="url(#lamp)" />
+  <path
+    d="M100 404 V334 L132 322 V282 H164 V322 L226 304 L256 256 L286 304 L348 322 V282 H380 V322 L412 334 V404 Z"
+    fill="#04050a"
+  />
+  <rect x="0" y="400" width="512" height="112" fill="#04050a" />
+
+  <!-- lit windows -->
+  <g fill="#ffcf7a">
+    <rect x="122" y="346" width="14" height="22" rx="2" />
+    <rect x="170" y="346" width="14" height="22" rx="2" />
+    <rect x="212" y="340" width="14" height="22" rx="2" />
+    <rect x="286" y="340" width="14" height="22" rx="2" />
+    <rect x="328" y="346" width="14" height="22" rx="2" />
+    <rect x="376" y="346" width="14" height="22" rx="2" opacity="0.35" />
+    <rect x="246" y="368" width="20" height="34" rx="3" opacity="0.85" />
+  </g>
+
+  <!-- something watching from the dark -->
+  <g fill="#59e3d6">
+    <ellipse cx="238" cy="446" rx="9" ry="5" />
+    <ellipse cx="274" cy="446" rx="9" ry="5" />
+  </g>
+</svg>

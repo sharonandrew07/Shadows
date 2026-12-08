@@ -1,0 +1,20 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.shadows.game'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.shadows.game'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+        def gameUrl = project.findProperty('gameUrl') ?: 'https://YOUR-SHADOWS-SITE.example'
+        buildConfigField 'String', 'GAME_URL', '"' + gameUrl.replace('\\', '\\\\').replace('"', '\\"') + '"'
+    }
+
+    buildFeatures { buildConfig true }
+}
